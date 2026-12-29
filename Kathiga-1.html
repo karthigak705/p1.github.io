@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Ooty - Tourist Guide</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+body { font-family:'Poppins',Arial,sans-serif; background:#f4f8f5; color:#333; }
+header { background:#123c32; padding:20px 7%; display:flex; justify-content:space-between; align-items:center; color:white; }
+.logo { font-size:28px; font-weight:bold; }
+nav a { color:white; text-decoration:none; margin-left:22px; font-size:16px; transition:.3s; }
+nav a:hover { color:#a8e6cf; }
+.hero { height:550px; background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Arts_College_Hill_Ooty_Nilgiris_Mar21_A7C_00188.jpg?width=1280") center/cover; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; color:white; padding:20px; }
+.hero h1 { font-size:55px; margin-bottom:20px; }
+.hero p { font-size:21px; margin-bottom:30px; }
+.btn { background:#1b7654; color:white; padding:14px 30px; text-decoration:none; border-radius:30px; transition:.3s; }
+.btn:hover { background:#0d4936; transform:scale(1.05); }
+section { padding:70px 8%; }
+.title { text-align:center; font-size:36px; color:#145c43; margin-bottom:40px; }
+.about { text-align:center; font-size:18px; line-height:1.9; max-width:900px; margin:auto; }
+.places { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:25px; }
+.card { background:white; border-radius:15px; overflow:hidden; box-shadow:0 5px 15px rgba(0,0,0,.12); transition:.3s; }
+.card:hover { transform:translateY(-10px); }
+.card img { width:100%; height:210px; object-fit:cover; }
+.card h3 { color:#145c43; padding:15px; font-size:21px; }
+.card p { padding:0 15px 20px; line-height:1.6; }
+.gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:18px; }
+.gallery img { width:100%; height:230px; object-fit:cover; border-radius:15px; transition:.3s; cursor:pointer; }
+.gallery img:hover { transform:scale(1.04); }
+.food { background:#e5f2e9; text-align:center; line-height:2.2; font-size:19px; }
+.travel { text-align:center; font-size:18px; line-height:2.5; }
+footer { background:#123c32; color:white; text-align:center; padding:30px; line-height:2; }
+@media (max-width:768px) {
+    header { flex-direction:column; gap:20px; }
+    nav { text-align:center; }
+    nav a { display:inline-block; margin:7px; }
+    .hero h1 { font-size:36px; }
+    .hero p { font-size:17px; }
+    .title { font-size:28px; }
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">🌿 Explore Ooty</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#places">Places</a>
+<a href="#gallery">Gallery</a>
+<a href="#travel">Travel</a>
+</nav>
+</header>
+<div class="hero" id="home">
+<h1>Welcome to Ooty</h1>
+<p>Queen of Hill Stations – Experience Nature's Beauty</p>
+<a href="#places" class="btn">Explore Places</a>
+</div>
+<section id="about">
+<h2 class="title">About Ooty</h2>
+<div class="about">
+<p>Ooty, also known as Udhagamandalam, is a beautiful hill station located in the Nilgiri Hills of Tamil Nadu. It is famous for its pleasant climate, green mountains, beautiful gardens, tea plantations and scenic landscapes. Ooty is one of the most popular tourist destinations in South India.</p>
+</div>
+</section>
+<section id="places">
+<h2 class="title">Famous Tourist Places</h2>
+<div class="places">
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Botanical_Gardens_-_Ootacamund_%28Ooty%29_-_India_03.JPG?width=800" alt="Botanical Garden">
+<h3>🌳 Botanical Garden</h3>
+<p>Famous for beautiful flowers, green lawns and amazing plants.</p>
+</div>
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ooty_lake_and_boat_house.jpg?width=800" alt="Ooty Lake">
+<h3>🏞️ Ooty Lake</h3>
+<p>Enjoy boating and the beautiful lake surrounded by nature.</p>
+</div>
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pine_forest_Ooty.jpg?width=800" alt="Pine Forest">
+<h3>🌲 Pine Forest</h3>
+<p>A peaceful forest destination with tall pine trees.</p>
+</div>
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Doddabetta_Peak.jpg?width=800" alt="Doddabetta Peak">
+<h3>🌿 Doddabetta Peak</h3>
+<p>Enjoy wonderful mountain views from the highest peak in the Nilgiris.</p>
+</div>
+</div>
+</section>
+<section id="gallery">
+<h2 class="title">Ooty Photo Gallery</h2>
+<div class="gallery">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Doddabetta_Peak.jpg?width=800" alt="Doddabetta Peak">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Botanical_Gardens_-_Ootacamund_%28Ooty%29_-_India_03.JPG?width=800" alt="Botanical Garden">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ooty_lake_and_boat_house.jpg?width=800" alt="Ooty Lake">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pine_forest_Ooty.jpg?width=800" alt="Pine Forest">
+</div>
+</section>
+<section class="food">
+<h2 class="title">Famous Foods of Ooty</h2>
+<p>🍫 Homemade Chocolates</p>
+<p>🍵 Nilgiri Tea</p>
+<p>🥕 Fresh Carrot</p>
+<p>🍓 Fresh Strawberries</p>
+<p>🍲 Local South Indian Foods</p>
+</section>
+<section id="travel">
+<h2 class="title">Travel Information</h2>
+<div class="travel">
+<p>🚂 <b>By Train:</b> Visit through Nilgiri Mountain Railway.</p>
+<p>🚌 <b>By Bus:</b> Bus facilities are available from major cities.</p>
+<p>🚗 <b>By Road:</b> Enjoy a beautiful road trip to Ooty.</p>
+<p>🌤️ <b>Best Time:</b> October to June.</p>
+</div>
+</section>
+<footer>
+<h3>🌿 Explore Ooty</h3>
+<p>Discover Nature | Experience Beauty | Enjoy Travel</p>
+<p id="datetime"></p>
+<p>Photo credits (Wikimedia Commons): <a style="color:#a8e6cf" href="https://commons.wikimedia.org/wiki/File:Botanical_Gardens_-_Ootacamund_%28Ooty%29_-_India_03.JPG">1</a> · <a style="color:#a8e6cf" href="https://commons.wikimedia.org/wiki/File:Ooty_lake_and_boat_house.jpg">2</a> · <a style="color:#a8e6cf" href="https://commons.wikimedia.org/wiki/File:Pine_forest_Ooty.jpg">3</a> · <a style="color:#a8e6cf" href="https://commons.wikimedia.org/wiki/File:Doddabetta_Peak.jpg">4</a> · <a style="color:#a8e6cf" href="https://commons.wikimedia.org/wiki/File:Arts_College_Hill_Ooty_Nilgiris_Mar21_A7C_00188.jpg">5</a></p>
+<p>© 2026 Ooty Tourist Guide. All Rights Reserved.</p>
+</footer>
+<script>
+// Welcome message
+window.onload = function () {
+    alert("Welcome to Ooty Tourist Guide! 🌿");
+};
+
+// Date and time
+function showDateTime() {
+    const now = new Date();
+    document.getElementById("datetime").innerHTML =
+        "Date: " + now.toLocaleDateString() + "<br>Time: " + now.toLocaleTimeString();
+}
+showDateTime();
+setInterval(showDateTime, 1000);
+
+// Gallery click
+document.querySelectorAll(".gallery img").forEach(function (image) {
+    image.addEventListener("click", function () {
+        alert("Explore the beautiful nature of Ooty! 🌄");
+    });
+});
+
+// Back to top button
+const topButton = document.createElement("button");
+topButton.innerHTML = "⬆ Back to Top";
+topButton.style.cssText = "position:fixed;bottom:20px;right:20px;padding:12px 18px;background:#145c43;color:white;border:none;border-radius:25px;cursor:pointer";
+document.body.appendChild(topButton);
+topButton.onclick = function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+};
+</script>
+</body>
+</html>
